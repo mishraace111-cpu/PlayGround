@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#070a14">
+  <title>NEON TOKYO — Midnight Run</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Neon Tokyo racing game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">N</span><span>NEON<span class="brand-light">TOKYO</span><small>MIDNIGHT RUN // 01</small></span></div>
+      <div class="network"><i></i><span>AI GRID</span><b>12 DRIVERS</b></div>
+      <button class="sound-btn" id="soundBtn" aria-label="Toggle sound">♫ <span>SOUND ON</span></button>
+    </header>
+    <section class="race-hud">
+      <div class="position-card"><small>POSITION</small><strong id="position">04<span>/12</span></strong><div class="position-progress"><i></i></div></div>
+      <div class="speed-card"><div class="speed-top"><span>VELOCITY</span><span class="gear">GEAR <b id="gear">3</b></span></div><div class="speed-value"><b id="speed">000</b><span>KM/H</span></div><div class="speed-bar"><i id="speedBar"></i></div></div>
+      <div class="race-info"><div><small>LAP</small><b id="lap">01 <span>/ 03</span></b></div><div><small>TIME</small><b id="timer">00:00.00</b></div><div class="damage-readout"><small>BODY</small><b id="damageText">100%</b><i><em id="damageBar"></em></i></div></div>
+    </section>
+    <div class="track-label"><span class="location-dot"></span><span id="district">SHIBUYA · CENTRAL LOOP</span><b>↑</b></div>
+    <div class="event-toast" id="toast"><b>CONTACT!</b><span>Bodywork damaged</span></div>
+    <div class="repair-prompt" id="repairPrompt"><span>▣</span> PIT LANE AHEAD <b>PRESS R TO REPAIR</b></div>
+    <div class="controls-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>DRIVE</span><i></i><kbd>SPACE</kbd><span>DRIFT</span><i></i><kbd>R</kbd><span>REPAIR</span></div>
+    <div class="touch-controls" aria-label="Touch driving controls"><button data-control="left">◀</button><button data-control="brake">▼</button><button data-control="gas">▲</button><button data-control="right">▶</button></div>
+    <div class="race-start" id="startOverlay"><div class="start-kicker">TOKYO AFTER DARK <span>•</span> 12 RACERS</div><h1>OWN THE<br><em>NIGHT.</em></h1><p>Neon streets. Close calls. No second place.</p><button id="startBtn">START YOUR ENGINE <b>↗</b></button><div class="start-footer">WASD / ARROWS TO DRIVE <span>·</span> R TO REPAIR AT THE PIT</div></div>
+    <div class="finish-overlay hidden" id="finishOverlay"><small>RACE COMPLETE</small><h2 id="finishTitle">NICE DRIVE.</h2><p id="finishCopy">The city is yours tonight.</p><button id="restartBtn">RACE AGAIN ↗</button></div>
+    <footer class="bottomline"><span>SHINJUKU EXPRESSWAY <b>→</b> BAYFRONT</span><span>03:17 AM <i>•</i> CLEAR NIGHT</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
